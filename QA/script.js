@@ -406,8 +406,8 @@ async function startMode(modeNum) {
         document.getElementById('quiz-title').innerText = `${subjectName} - ランダム実力テスト`;
         await setupQuizScreen();
     } else if (modeNum === 4) {
-        activeQuestions = questions.filter((q) => myStars.includes(q._origIdx));
-        document.getElementById('quiz-title').innerText = `${subjectName} - ★ わからない問題 復習テスト`;
+        activeQuestions = shuffle(questions.filter((q) => myStars.includes(q._origIdx)));   // 毎回ランダムな順番
+        document.getElementById('quiz-title').innerText = `${subjectName} - ★ わからない問題 復習テスト（ランダム）`;
         await setupQuizScreen();
     }
 }
