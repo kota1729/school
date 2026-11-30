@@ -1,6 +1,6 @@
 (function () {
-    const SUBJECT_ID = "joho_shori";
-    const SUBJECT_NAME = "情報処理";
+    const SUBJECT_ID = "joho_kiso";
+    const SUBJECT_NAME = "情報基礎";
     const SUBJECT_ORDER = 1;
 
     const questions = [
